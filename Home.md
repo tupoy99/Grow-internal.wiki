@@ -1,1 +1,1 @@
-https://ds-blobs-4.cdn.devapps.ru/22389482/S9_Rus_Android1.4.exe
+https://4pda.to/forum/index.php?act=attach&id=22389482&dlsess=63fb0185826edcce13fd7df31c625886
