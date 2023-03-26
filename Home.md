@@ -1,1 +1,1 @@
-https://4pda.to/forum/index.php?act=attach&id=22389482&dlsess=63fb0185826edcce13fd7df31c625886
+https://ava4.androidfilehost.com/dl/JgEPuWeoFOwzeXUQ9yt21A/1679926864/17248734326145707709/lineage-12.1-20210102-UNOFFICIAL-i9105p.zip
