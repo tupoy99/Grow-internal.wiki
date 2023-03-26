@@ -1,1 +1,1 @@
-https://4pda.to/forum/index.php?act=attach&id=13263944&dlsess=ccc29deb3cf1d7daaa2e4ba7099f33d6
+https://ds-blobs-2.cdn.devapps.ru/13263944/TWRP_3.3.1-0_i9105.7z
