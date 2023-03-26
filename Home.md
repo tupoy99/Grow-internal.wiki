@@ -1,1 +1,1 @@
-https://master.dl.sourceforge.net/project/opengapps/arm/20220215/open_gapps-arm-5.1-nano-20220215.zip?viasf=1
+https://master.dl.sourceforge.net/project/opengapps/arm/20220215/open_gapps-arm-5.1-nano-20220215.zip
