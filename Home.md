@@ -1,1 +1,1 @@
-https://master.dl.sourceforge.net/project/opengapps/arm/20220215/open_gapps-arm-5.1-nano-20220215.zip
+https://4pda.to/forum/index.php?act=attach&id=13263944&dlsess=ccc29deb3cf1d7daaa2e4ba7099f33d6
