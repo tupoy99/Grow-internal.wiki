@@ -1,1 +1,1 @@
-https://ds-blobs-2.cdn.devapps.ru/13263944/TWRP_3.3.1-0_i9105.7z?s=003551475f5564636420619f0000000054bb6ead6debeb2d37aeccd89c425b24
+https://4pda.to/forum/dl/post/13263944/TWRP_3.3.1-0_i9105.7z
