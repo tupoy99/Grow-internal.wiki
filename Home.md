@@ -1,1 +1,1 @@
-https://4pda.to/forum/dl/post/13263944/TWRP_3.3.1-0_i9105.7z
+https://ava5.androidfilehost.com/dl/yjgP1wEufwtaevwhn163CA/1679931096/17248734326145707745/lineage-12.1-20210102-UNOFFICIAL-i9105.zip
