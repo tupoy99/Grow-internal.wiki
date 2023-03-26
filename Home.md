@@ -1,1 +1,1 @@
-https://ava4.androidfilehost.com/dl/JgEPuWeoFOwzeXUQ9yt21A/1679926864/17248734326145707709/lineage-12.1-20210102-UNOFFICIAL-i9105p.zip
+https://master.dl.sourceforge.net/project/opengapps/arm/20220215/open_gapps-arm-5.1-nano-20220215.zip?viasf=1
