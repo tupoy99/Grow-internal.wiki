@@ -1,1 +1,1 @@
-https://mva1.androidfilehost.com/dl/_KS7cWqK3if_MJmhXJdxSA/1680260385/4279422670115730738/SamFwToolSetup_v4.3.zip
+https://download2433.mediafire.com/5ea7y094cwugWAS94N4AFjGmtla6GjsSN5xb5PQzc12nlpXAEmZ2A31rMrmnl3U-1iIYnaQIbKY4GHyyDXW8mgIe9qQ-/y479p31soqjqkce/UnlockTool-2023-03-30-0.exe
