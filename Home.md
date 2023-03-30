@@ -1,1 +1,1 @@
-https://mva1.androidfilehost.com/dl/_KS7cWqK3if_MJmhXJdxSA/1680260385/4279422670115730738/SamFwToolSetup_v4.3.zip?
+https://mva1.androidfilehost.com/dl/_KS7cWqK3if_MJmhXJdxSA/1680260385/4279422670115730738/SamFwToolSetup_v4.3.zip
