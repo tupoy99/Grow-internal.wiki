@@ -1,1 +1,1 @@
-https://ava5.androidfilehost.com/dl/yjgP1wEufwtaevwhn163CA/1679931096/17248734326145707745/lineage-12.1-20210102-UNOFFICIAL-i9105.zip
+https://mva1.androidfilehost.com/dl/_KS7cWqK3if_MJmhXJdxSA/1680260385/4279422670115730738/SamFwToolSetup_v4.3.zip?
