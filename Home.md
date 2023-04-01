@@ -1,1 +1,1 @@
-https://gfs270n151.userstorage.mega.co.nz/dl/kjJ-tpxB2lxCvwI3jo7RsGRNKQnwTCJ6hSSoHA_OE0JVhXqCpYpM-yyXZFBRJwu96fhtJh_OiHxQknw-dz7RzLTTd2yKrwJpJDR0mIx0xLvOeuZpfOt3RJtrhUdfiA/393216-786431
+https://devdrive.cloud/db40eadf6daf5a7d/SamsungToolPRO_45.9_MobileRdx.com.zip
