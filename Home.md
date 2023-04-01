@@ -1,1 +1,1 @@
-https://dl1.devdrive.cloud/db40eadf6daf5a7d/SamsungToolPRO_45.9_MobileRdx.com.zip?download_token=21f22d880095ad4955f36fa124618ee206b96a85ff1664d892421c1c02518327
+https://mva1.androidfilehost.com/dl/qpI3I-pXvB1x4c3VfffREw/1680447461/4279422670115732313/SamFwToolSetup_v4.4_fix.zip
