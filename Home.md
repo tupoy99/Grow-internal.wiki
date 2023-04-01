@@ -1,1 +1,1 @@
-https://devdrive.cloud/db40eadf6daf5a7d/SamsungToolPRO_45.9_MobileRdx.com.zip
+https://dl1.devdrive.cloud/db40eadf6daf5a7d/SamsungToolPRO_45.9_MobileRdx.com.zip
