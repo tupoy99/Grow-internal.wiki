@@ -1,1 +1,1 @@
-https://ds-blobs-2.cdn.devapps.ru/27912935/MT2.13.4.apk
+https://ds-blobs-2.cdn.devapps.ru/27912935/MT2.13.4.apk?s=003551475f55673e6429ad5e00000000be8108f43153c7c3259a1ed2e250b7bf
