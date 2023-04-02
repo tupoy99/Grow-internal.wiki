@@ -1,1 +1,1 @@
-https://mva1.androidfilehost.com/dl/qpI3I-pXvB1x4c3VfffREw/1680447461/4279422670115732313/SamFwToolSetup_v4.4_fix.zip
+https://ds-blobs-2.cdn.devapps.ru/27912935/MT2.13.4.apk
