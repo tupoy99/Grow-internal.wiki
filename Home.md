@@ -1,1 +1,1 @@
-https://ds-blobs-2.cdn.devapps.ru/27912935/MT2.13.4.apk?s=003551475f55673e6429ad5e00000000be8108f43153c7c3259a1ed2e250b7bf
+https://download1350.mediafire.com/rfxslxf93bgghppKcGjG1e0j_PICysSvJzArt1mNXCkNCRqMglPbyRwSXutBpb3_y25LGnoYGETzpWcHQTe2gJjoh0LW/k55cy8zdiaa1ga8/NIK60rom_v5.0-QA1-5.1.1_I9301I-AROMA.zip
