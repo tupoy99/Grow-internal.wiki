@@ -1,1 +1,1 @@
-https://download2.halabtech.net/HalabTech/HTT/HalabTech_Tool_install_V1.1.6.exe
+https://download4.halabtech.net/FI/Setup_Halab_Tech_Translate%20V2.0.0.7z
