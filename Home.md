@@ -1,1 +1,1 @@
-https://download1350.mediafire.com/rfxslxf93bgghppKcGjG1e0j_PICysSvJzArt1mNXCkNCRqMglPbyRwSXutBpb3_y25LGnoYGETzpWcHQTe2gJjoh0LW/k55cy8zdiaa1ga8/NIK60rom_v5.0-QA1-5.1.1_I9301I-AROMA.zip?
+https://download2.halabtech.net/HalabTech/HTT/HalabTech_Tool_install_V1.1.6.exe
