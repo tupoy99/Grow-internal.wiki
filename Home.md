@@ -1,1 +1,1 @@
-https://download4.halabtech.net/FI/Setup_Halab_Tech_Translate%20V2.0.0.7z
+https://deploy.totallyacdn.com/desktop-apps/2.6.14/Windscribe_2.6.14.exe
