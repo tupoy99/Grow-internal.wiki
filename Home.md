@@ -1,1 +1,1 @@
-https://deploy.totallyacdn.com/desktop-apps/2.6.14/Windscribe_2.6.14.exe
+https://trust.zone/downloads/clients/Windows/Trust.Zone_VPN_v.2098.exe
