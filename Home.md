@@ -1,1 +1,1 @@
-https://trust.zone/downloads/clients/Windows/Trust.Zone_VPN_v.2098.exe
+https://trust.zone/downloads/clients/Windows/Trust.Zone_VPN_v.2098.exe?
