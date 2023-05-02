@@ -1,1 +1,1 @@
-https://dl.satdl.com/download2?id=528689967
+https://ds-blobs-2.cdn.devapps.ru/20929651/iFrpfile+all+in+one+tool.rar
