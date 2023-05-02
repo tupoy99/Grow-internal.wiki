@@ -1,1 +1,1 @@
-https://trust.zone/downloads/clients/Windows/Trust.Zone_VPN_v.2098.exe
+https://dl.satdl.com/download2?id=528689967
