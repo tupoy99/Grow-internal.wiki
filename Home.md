@@ -1,1 +1,1 @@
-https://ds-blobs-2.cdn.devapps.ru/20929651/iFrpfile+all+in+one+tool.rar?s=003551475f5564a9645106e1000000006061601bd9f56777739f6baaf47352fd
+https://mgb1.androidfilehost.com/dl/N6kkuv5VRKfHV9TuUg7leg/1683903310/10620683726822052577/SamFwToolSetup_v4.6.zip
