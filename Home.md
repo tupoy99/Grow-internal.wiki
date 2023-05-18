@@ -1,1 +1,1 @@
-https://mgb1.androidfilehost.com/dl/N6kkuv5VRKfHV9TuUg7leg/1683903310/10620683726822052577/SamFwToolSetup_v4.6.zip
+https://huaweidevices.ru/5huaweiromofficealfirmware3d/P8-GRA-UL00/Huawei_P8_GRA-UL00_V100R001C00B182_China.zip
