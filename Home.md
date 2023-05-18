@@ -1,1 +1,1 @@
-https://huaweidevices.ru/5huaweiromofficealfirmware3d/P8-GRA-UL00/Huawei_P8_GRA-UL00_V100R001C00B182_China.zip
+https://device-forum.com/files/soft/InfinityBox_install_CM2MT2_v2.35.zip
