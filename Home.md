@@ -1,1 +1,1 @@
-https://device-forum.com/files/soft/InfinityBox_install_CM2MT2_v2.35.zip
+https://download1523.mediafire.com/rgsazkr2mqqgXuqfMKvp9VoYW3sbd07pzwY7e5rlQlH-UZrJwImvLSjZYkVslIylYdDgYZQmxPRDP377Tc8TqbA9Ac_q1ZtPALNe1HmN6LxZis1hNcYKMxMkdxuLIxRE8euz0eQ2DTJh9WfVeU6hLPFc7fDT-_2L3sNp5wHvBJKx/iv8x7q452wy6fwy/MT6580__samsung__SM-G950__hero2qltechn__7.0__ALPS.L1.MP6.V2.19_HCT6580.WEG.A.L_P55.zip
