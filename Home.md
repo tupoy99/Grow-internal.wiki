@@ -1,1 +1,1 @@
-https://master.dl.sourceforge.net/project/opengapps/arm64/20220215/open_gapps-arm64-8.1-stock-20220215.zip
+https://ds-blobs-4.cdn.devapps.ru/16937870/WebView.apk
