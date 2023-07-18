@@ -1,1 +1,1 @@
-https://master.dl.sourceforge.net/project/opengapps/arm64/20220215/open_gapps-arm64-8.1-pico-20220215.zip?viasf=1
+https://master.dl.sourceforge.net/project/opengapps/arm64/20220215/open_gapps-arm64-8.1-pico-20220215.zip
