@@ -1,1 +1,1 @@
-https://ds-blobs-4.cdn.devapps.ru/16937870/WebView.apk
+https://ds-blobs-4.cdn.devapps.ru/16937870/WebView.apk?s=003551475f55659f64b686b00000000075ada5f0bf6494bd8aae7dd501cccbe1
