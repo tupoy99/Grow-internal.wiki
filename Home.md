@@ -1,1 +1,1 @@
-https://midgard.s1.5playdisk.com/124f8c349f59e7e2c84d23d18fd9a794:2023081714/files/niffelheim-vikings-survival-1.5.73-mod-menu-5play.apk
+https://ds-blobs-4.cdn.devapps.ru/28749919/Niffelheim.v.1.5.62.b.10562.part1.rar
