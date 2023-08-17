@@ -1,1 +1,1 @@
-https://d41.dwnserver.com/download/d2b53331-1c0d-46c0-9e76-61aa1161d512/Niffelheim-v1-5-73-mod.apk
+https://s1.5playdisk.com/124f8c349f59e7e2c84d23d18fd9a794:2023081714/files/niffelheim-vikings-survival-1.5.73-mod-menu-5play.apk
