@@ -1,1 +1,1 @@
-https://ds-blobs-4.cdn.devapps.ru/28749919/Niffelheim.v.1.5.62.b.10562.part1.rar
+https://d41.dwnserver.com/download/24378364-d9d4-41f2-b778-eceb91998399/Niffelheim-v1-5-73-mod.apk/
