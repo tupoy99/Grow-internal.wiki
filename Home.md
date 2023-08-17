@@ -1,1 +1,1 @@
-https://dwdisc.com/dw10d71ecd/download.html#/download/Niffelheim-v1-5-73-mod.apk
+https://d41.dwnserver.com/download/d2b53331-1c0d-46c0-9e76-61aa1161d512/Niffelheim-v1-5-73-mod.apk
