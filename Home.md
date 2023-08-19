@@ -1,1 +1,1 @@
-https://download.xiaomiprotool.com/Xiaomi_Pro_Tool_v6.5.zip
+https://download-files.wixmp.com/raw/4519b4_fc0b8801c7424125b31054f761d48d59.rar
