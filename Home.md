@@ -1,1 +1,1 @@
-https://ava6.androidfilehost.com/dl/T96qAgX914lLwVoarMrn_w/1692509777/15664248565197184346/Xiaomi_Pro_Tool_v6.1.zip
+https://download.xiaomiprotool.com/Xiaomi_Pro_Tool_v6.5.zip
