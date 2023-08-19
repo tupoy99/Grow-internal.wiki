@@ -1,1 +1,1 @@
-https://download-files.wixmp.com/raw/4519b4_fc0b8801c7424125b31054f761d48d59.rar
+https://ava6.androidfilehost.com/dl/T96qAgX914lLwVoarMrn_w/1692509777/15664248565197184346/Xiaomi_Pro_Tool_v6.1.zip
