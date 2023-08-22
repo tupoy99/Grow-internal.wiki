@@ -1,1 +1,1 @@
-https://dl2.infinity-box.com/00/pub/?dir=/software/&uid=19592&file=CM2MT2_boot-pack_v2.43_pass_1111.7z
+https://dl1.infinity-box.com/cache/00051065-1559359411/CM2MT2_v2.47_pass_1111.7z
