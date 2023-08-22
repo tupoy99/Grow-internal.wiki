@@ -1,1 +1,1 @@
-https://download-files.wixmp.com/raw/4519b4_fc0b8801c7424125b31054f761d48d59.rar
+https://dl2.infinity-box.com/00/pub/?dir=/software/&uid=19592&file=CM2MT2_boot-pack_v2.43_pass_1111.7z
