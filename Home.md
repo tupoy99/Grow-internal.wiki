@@ -1,1 +1,1 @@
-https://ds-blobs-4.cdn.devapps.ru/24204758/Android_System_Webview_v.95.0.4638.74%28463807403%29%285.0-12.0%29%28arm7a%2Carm64-8a%29.apk?
+https://ds-blobs-4.cdn.devapps.ru/24204758/Android_System_Webview_v.95.0.4638.74%28463807403%29%285.0-12.0%29%28arm7a%2Carm64-8a%29.apk
