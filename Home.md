@@ -1,1 +1,1 @@
-https://dl1.infinity-box.com/cache/00051065-1559359411/CM2MT2_v2.47_pass_1111.7z
+https://ds-blobs-4.cdn.devapps.ru/24204758/Android_System_Webview_v.95.0.4638.74%28463807403%29%285.0-12.0%29%28arm7a%2Carm64-8a%29.apk?
