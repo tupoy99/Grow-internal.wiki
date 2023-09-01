@@ -1,1 +1,1 @@
-https://tool.dongle.dl12.easy-firmware.com/files/update453.7z
+https://www.mediafire.com/file_premium/8rjj45bswaqzs3a/UnlockTool-2023-08-29-0.exe/file
