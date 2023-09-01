@@ -1,1 +1,1 @@
-https://ds-blobs-4.cdn.devapps.ru/24204758/Android_System_Webview_v.95.0.4638.74%28463807403%29%285.0-12.0%29%28arm7a%2Carm64-8a%29.apk?s=003551470cdd928764e9a1730000000001e5ccbf00e0450f26bc1c75dec8b8b3
+https://tool.dongle.dl12.easy-firmware.com/files/update453.7z
