@@ -1,1 +1,1 @@
-https://download2393.mediafire.com/b94jjlbcvfxgpKJrbRjNEQiHItJQQaLTmXRUBMPbVf5j18B0UTR6kdHWVTU_cIlA-FuQRbD4cmAxrKJDP_iJpNnA5MyHA5XR9kkcK8axG9y_oKrJ-TsL_NhCG0cN6CGQnLKSuMR_QfLi2LcnYxzE6fAYMHu0r32qWbC_wFzop-Ex/csohmp6ggjjdbw7/UnlockTool-2023-09-02-0.exe
+https://tool.dongle.dl12.easy-firmware.com/files/update453_04.7z
