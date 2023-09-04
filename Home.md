@@ -1,1 +1,1 @@
-https://riff.turbo-support.com/index.php?dir=support_files/Resurrectors/&file=Samsung_G532F_ISP.dll
+https://riff.turbo-support.com/index.php?dir=support_files/RepairPacks/&file=Samsung_G532F_XXU1ARB1_ISP.riffpkg
