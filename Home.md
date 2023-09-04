@@ -1,1 +1,1 @@
-https://tool.dongle.dl12.easy-firmware.com/files/update453_04.7z
+https://riff.turbo-support.com/index.php?dir=support_files/Resurrectors/&file=Samsung_G532F_ISP.dll
