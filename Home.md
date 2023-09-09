@@ -1,1 +1,1 @@
-https://riff.turbo-support.com/support_files/RepairPacks/&file=Samsung_G532F_XXU1ARB1_ISP.riffpkg
+https://cdn.download.comodo.com/cis/download/installs/8060/standalone/cispro_installer.exe?af=7719
