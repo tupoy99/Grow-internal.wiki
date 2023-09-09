@@ -1,1 +1,1 @@
-https://cdn.download.comodo.com/cis/download/installs/8060/standalone/cispro_installer.exe?af=7719
+https://cdn.download.comodo.com/cis/download/installs/8060/standalone/cispro_installer.exe
