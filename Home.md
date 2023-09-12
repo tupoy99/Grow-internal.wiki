@@ -1,1 +1,1 @@
-https://cdn.download.comodo.com/cis/download/installs/8060/standalone/cispro_installer.exe
+https://download2282.mediafire.com/ulzdu354h9ggijx6QfFL8aqyv8rdo6_YnVeogq-pcfQd2B3vQAndSHHL6ISo_Ki2-UfhO6iDY3_E1B-J4oSVtnxASPvgRx15IG6ZrXzcc77A-CDR1qLrlQ64lxrgseMMrazA_u13vMqlWMH5XTfzYJ_hVZ2-IrFw1TM5rJ_NIcGbIeY/nkj2txj8nqjh4fy/Sugar_MTK_SP_V5.3.4R_Setup.zip
