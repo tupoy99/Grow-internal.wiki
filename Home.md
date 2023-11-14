@@ -1,1 +1,1 @@
-https://androidhost.ru/3w9?download_token=1ddf0de7df9f53a84298cc1929e63563530b09d2279a7dc5af9ac7c0560cc8dc
+https://androidhost.ru/3w9/Huawei_Y336-U02_V100R001C479B115_Firmware_Russian_Federation_Central_Asia_&_Caucasia_CHANNEL_B_CHANNEL_B_andriod4.0_EMUI3.1_05021TSR_androidhost.ru.zip
