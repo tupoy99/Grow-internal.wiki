@@ -1,1 +1,1 @@
-https://download2282.mediafire.com/ulzdu354h9ggijx6QfFL8aqyv8rdo6_YnVeogq-pcfQd2B3vQAndSHHL6ISo_Ki2-UfhO6iDY3_E1B-J4oSVtnxASPvgRx15IG6ZrXzcc77A-CDR1qLrlQ64lxrgseMMrazA_u13vMqlWMH5XTfzYJ_hVZ2-IrFw1TM5rJ_NIcGbIeY/nkj2txj8nqjh4fy/Sugar_MTK_SP_V5.3.4R_Setup.zip
+https://androidhost.ru/3w9?download_token=1ddf0de7df9f53a84298cc1929e63563530b09d2279a7dc5af9ac7c0560cc8dc
