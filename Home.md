@@ -1,1 +1,1 @@
-https://ava3.androidfilehost.com/dl/bw7Q-lQUjaTOYlBmwvGqag/1700037988/890278863836296268/Y336-U02V100R001C328B118.7z
+https://torguard.net/downloads/new/torguard-setup-latest.exe
