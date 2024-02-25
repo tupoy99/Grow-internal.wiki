@@ -1,1 +1,1 @@
-https://torguard.net/downloads/new/torguard-setup-latest.exe
+https://download2431.mediafire.com/wke6h1eqfedg4vOll5ac2SBMQhlemjrGGARZK6YndMfOOIrPPLLPKH6EF0ZBPpLY7gnD7xf__iuBYSEoSIXM9ZLEt7-4FESFgXiUD3d5iQURk-kFkIHsTTBM_V6qTqMV5pCQisoPmeYqlzbYboGzFEj9SwCEiGlzLQAeRhLInNsVhw/yv0sq3790r6s7mw/UnlockTool-2024-02-24-0.exe
